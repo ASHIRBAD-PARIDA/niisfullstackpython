@@ -1,0 +1,6 @@
+print("Enter radious:")
+r=float(input())
+print("Enter height:")
+h=float(input())
+a=2*3.14*r*(r+h)
+print("Total surface area of cylinder=",a)

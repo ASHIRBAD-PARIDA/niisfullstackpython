@@ -1,0 +1,10 @@
+print("enter rectangle length")
+L=int(input())
+print("enter rectangle width")
+W=int(input())
+area=L*W
+perimeter=2*(L*W)
+print("length=",L)
+print("width",W)
+print("area =",area)
+print("perimeter=",perimeter)

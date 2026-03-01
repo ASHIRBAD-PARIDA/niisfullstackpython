@@ -1,0 +1,6 @@
+print("Enter weight(in kg):")
+w=float(input())
+print("enter height(in meter):")
+h=float(input())
+bmi=w/(h*h)
+print("Body mass index",bmi)

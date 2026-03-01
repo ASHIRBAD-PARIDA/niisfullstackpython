@@ -1,0 +1,6 @@
+print("Enter original price:")
+p=float(input())
+print("Enter discount rate:")
+d=float(input())
+disc=p-(p*d/100)
+print("Final discount price:",disc)
